@@ -69,7 +69,7 @@ uv init
 <p>This generates multiple files — leave them untouched.</p>
 
 <h3>3️⃣ Open <code>main.py</code> and Paste Your MCP Server Code</h3>
-<p>Example MCP server reference: <a href="https://github.com/DhruvProgrammer/MCP">https://github.com/DhruvProgrammer/MCP</a></p>
+<p>Example MCP server reference: <a href="https://github.com/wakeupcoders/AI-Notes/MCP-Hello-World">https://github.com/wakeupcoders/AI-Notes/MCP-Hello-World</a></p>
 
 <h3>4️⃣ Install MCP Server into Claude</h3>
 <pre>
@@ -115,3 +115,4 @@ Yes, setup takes a bit of patience — but once it’s working, it feels like ma
 <hr/>
 
 <p align="center">✨ Built with curiosity and caffeine by <b>Dhruv</b> ✨</p>
+
